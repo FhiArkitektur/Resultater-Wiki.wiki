@@ -1,0 +1,1 @@
+Her beskriver vi roller, mandat og myndighet knyttet til arkitektur i FHI
