@@ -1,6 +1,6 @@
 Her dokumenterer vi hvordan arkitekturstyring ser ut i FHI
 
-UTKAST
+# UTKAST
 
 # Styringsstruktur
 
@@ -27,16 +27,17 @@ Møtefrekvensen bør gjøre det mulig å få tatt beslutninger regelmessig og s�
 
 ## Arkitekturråd
 ### Mandat
-Arkitekturrådet skal være et rådgivende organ og skal kunne kontaktes ved utfordringer som ikke kan løses i utviklings-teamene (gjennom møter, digitale kanaler etc.).
+Arkitekturrådet skal være et rådgivende organ og skal kunne kontaktes (gjennom møter, digitale kanaler etc.) ved utfordringer som ikke kan løses i utviklings-teamene.
+
 I tillegg skal arkitekturrådet ha ansvar og myndighet til å:
 
-* har myndighet til å operasjonalisere arkitektur-rammeverket
-* har ansvar for å dokumentere og operasjonalisere arkitektur-rammeverket
-* har ansvar for forvaltningen av arkitektur-rammeverket, herunder arkitekturprinsipper etc
-* har ansvaret og myndighet for at arkitektur-rammeverket implementeres
-* har ansvaret og myndighet for at arkitektur-rammeverket etterleves
-* utarbeider saksunderlaget til arkitekturstyret
-* har myndighet til å ta beslutninger som ligger innenfor arkitektur-rammeverket
+* operasjonalisere arkitektur-rammeverket
+* dokumentere og operasjonalisere arkitektur-rammeverket
+* forvalte arkitektur-rammeverket, herunder arkitekturprinsipper etc
+* implementere arkitektur-rammeverket
+* sikre etterlevelse av arkitektur-rammeverket
+* utarbeide saksunderlaget til arkitekturstyret
+* ta beslutninger som ligger innenfor arkitektur-rammeverket
 > beslutninger som vil føre til en endring av rammeverket eller som kan ha større organisatoriske, teknologiske, finansielle eller omdømmemessige konsekvenser skal løftes til arkitekturstyret
 
 ### Medlemmer
@@ -50,3 +51,5 @@ Medlemmer i arkitekturrådet burde dekke et bredt spekter av arkitektur som f.ek
 * sikkerhetsarkitekter
 * plattformarkitekter
 * tech-leads
+
+Arkitekturrådet skal ledes av en person som utpekes av arkitekturstyret. Lederen skal kunne bruke x% av sin arbeidstid til å lede rådet.
