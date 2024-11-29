@@ -19,9 +19,34 @@ Saker som blir vurdert til å ha store konsekvenser (organisatorisk, finansiell,
 
 ### Medlemmer
 Arkitekturstyret skal representere (eller ivareta interessene til) alle områder i instituttet.
+Arkitekturstyret ledes av xxxx
 
 ### Møtefrekvens
 Møtefrekvensen bør gjøre det mulig å få tatt beslutninger regelmessig og så raskt som mulig (f.eks. ukentlig)
 
 
 ## Arkitekturråd
+### Mandat
+Arkitekturrådet skal være et rådgivende organ og skal kunne kontaktes ved utfordringer som ikke kan løses i utviklings-teamene (gjennom møter, digitale kanaler etc.).
+I tillegg skal arkitekturrådet ha ansvar og myndighet til å:
+
+* har myndighet til å operasjonalisere arkitektur-rammeverket
+* har ansvar for å dokumentere og operasjonalisere arkitektur-rammeverket
+* har ansvar for forvaltningen av arkitektur-rammeverket, herunder arkitekturprinsipper etc
+* har ansvaret og myndighet for at arkitektur-rammeverket implementeres
+* har ansvaret og myndighet for at arkitektur-rammeverket etterleves
+* utarbeider saksunderlaget til arkitekturstyret
+* har myndighet til å ta beslutninger som ligger innenfor arkitektur-rammeverket
+> beslutninger som vil føre til en endring av rammeverket eller som kan ha større organisatoriske, teknologiske, finansielle eller omdømmemessige konsekvenser skal løftes til arkitekturstyret
+
+### Medlemmer
+Medlemmer i arkitekturrådet burde dekke et bredt spekter av arkitektur som f.eks.:
+
+* virksomhetsarkitekter
+* løsningsarkitekter
+* applikasjonsarkitekter
+* infrastrukturarkitekter
+* informasjonsarkitekter
+* sikkerhetsarkitekter
+* plattformarkitekter
+* tech-leads
