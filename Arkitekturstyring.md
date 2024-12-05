@@ -85,4 +85,20 @@ Alle utviklings- og prosjektteam er forpliktet til å ha kjennskap til (eller gj
 
 Ledende IT-arkitekt har et særlig ansvar i å ha kjennskap arkitektur-rammeverket og være en diskusjonspartner for teamene ved behov.
 
+# Kontinuerlig forbedring av arkitektur-rammeverket
+Alle utviklings- og prosjektteam samt arkitekter og andre personer i FHI som har innspill skal kunne komme med endringsforslag av arkitektur-rammeverket til arkitekturrådet. Endringsforslag skal kunne fremmes fortløpende i egnete kanaler og arkitekturrådet skal vurdere disse. Innmelder skal kunne få en tilbakemelding om innspillet innen rimelig tid.
+Beslutninger som arkitekturrådet vurderer å være utenfor deres mandat skal løftes til arkitekturstyret ved behov. 
+
+# Prosjekter og produkter
+Utviklingsteam med ansvar for produkter (produktteam) og utviklingsteam med ansvar for prosjekter (prosjektteam) skal kunne få råd om og godkjenning av arkitektur-design av arkitekturrådet.
+Teamene skal gjennomføre en selv-vurdering av designet og basert på utfallet av denne møte i arkitekturrådet for å få en godkjenning av designet, dvs. før utviklingen starter.
+
+Prosjekt- og produktteam SKAL møte i arkitektur-rådet hvis selv-vurderingen tilsier det:
+
+* utviklingen innebærer et nytt design eller en re-design som ikke er iht. omforente arkitektur-prinsipper: presentasjon av designet i arkitektur-rådet
+* utviklingen berører virksomhetskritiske løsninger (f.eks. fellestjenester): presentasjon av designet i arkitektur-rådet
+* utvikling av nye løsninger: presentasjon av designet i arkitektur-rådet
+* utprøving gjennom en PoC: informasjon til arkitektur-rådet og godkjenning av design før man går over i en ny fase
+* utviklingen baserer seg på omforente arkitektur-prinsipper: informasjon til arkitektur-rådet (ingen møteplikt)
+
 
