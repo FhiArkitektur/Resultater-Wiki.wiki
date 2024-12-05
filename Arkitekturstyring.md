@@ -27,7 +27,7 @@ Møtefrekvensen bør gjøre det mulig å få tatt beslutninger regelmessig og s�
 
 ## Arkitekturråd
 ### Mandat
-Arkitekturrådet skal være et rådgivende organ og skal kunne kontaktes (gjennom møter, digitale kanaler etc.) ved utfordringer som ikke kan løses i utviklings-teamene.
+Arkitekturrådet skal være et rådgivende og godkjennende organ og skal kunne kontaktes (gjennom møter, digitale kanaler etc.) ved utfordringer som ikke kan løses i utviklings-teamene.
 
 I tillegg skal arkitekturrådet ha ansvar og myndighet til å:
 
@@ -38,6 +38,8 @@ I tillegg skal arkitekturrådet ha ansvar og myndighet til å:
 * sikre etterlevelse av arkitektur-rammeverket
 * utarbeide saksunderlaget til arkitekturstyret
 * ta beslutninger som ligger innenfor arkitektur-rammeverket
+* godkjenner eller avviser designforslag fra utviklingsteam eller prosjekt-team
+
 > beslutninger som vil føre til en endring av rammeverket eller som kan ha større organisatoriske, teknologiske, finansielle eller omdømmemessige konsekvenser skal løftes til arkitekturstyret
 
 ### Medlemmer
@@ -53,3 +55,13 @@ Medlemmer i arkitekturrådet burde dekke et bredt spekter av arkitektur som f.ek
 * tech-leads
 
 Arkitekturrådet skal ledes av en person som utpekes av arkitekturstyret. Lederen skal kunne bruke x% av sin arbeidstid til å lede rådet.
+
+## Ledende IT-arkitekt:
+
+### Ansvar og myndighet:
+
+Ledende IT-arkitekt skal:
+* ha ansvar for at all utvikling skjer innenfor omforente arkitektur-rammeverk
+* ha myndighet til å ta beslutninger som ligger innenfor omforente arkitektur-rammeverk
+* være rådgivende overfor utviklings- og prosjekt-teamene
+* ha ansvar til å ta opp saker som utfordrer arkitektur-rammeverket i arkitektur-rådet
