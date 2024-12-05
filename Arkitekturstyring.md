@@ -80,4 +80,9 @@ Styret har også ansvaret for at beslutningene blir dokumentert på et egnet ste
 Arkitekturrådet er ansvarlig for å kommunisere hvordan og når beslutningen skal implementeres i egnete kanaler slik at alle som er interessert kan vurdere hvordan deres løsning vil bli påvirket av implemneteringen.
 Rådet er også ansvarlig for å dokumentere implementeringen på et egnet setd som er tilgjnengelig for alle slik at man kan gjenfinne implementeringen til enhver tid.
 
+# Etterlevelse
+Alle utviklings- og prosjektteam er forpliktet til å ha kjennskap til (eller gjøre seg kjent med) arkitektur-rammeverket. Arkitektur-rammeverket skal følges i utvikling av programvare.
+
+Ledende IT-arkitekt har et særlig ansvar i å ha kjennskap arkitektur-rammeverket og være en diskusjonspartner for teamene ved behov.
+
 
