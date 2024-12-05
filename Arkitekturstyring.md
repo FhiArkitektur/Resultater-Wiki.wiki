@@ -70,6 +70,9 @@ Ledende IT-arkitekt skal:
 
 Arkitekturforum skal være en møteplass (først og fremst digitalt) hvor alle som er interessert kan diskutere arkitekturspørsmål.
 
+## Produkt- og prosjektteam
+Produkt- og prosjektteamene skal forholde seg til arkitektur-rammeverket og skal kunne gi innspill til forbedringer av disse.
+
 
 # Kommunikasjon, dokumentasjon og implementering av arkitekturbeslutninger
 
@@ -81,9 +84,9 @@ Arkitekturrådet er ansvarlig for å kommunisere hvordan og når beslutningen sk
 Rådet er også ansvarlig for å dokumentere implementeringen på et egnet setd som er tilgjnengelig for alle slik at man kan gjenfinne implementeringen til enhver tid.
 
 # Etterlevelse
-Alle utviklings- og prosjektteam er forpliktet til å ha kjennskap til (eller gjøre seg kjent med) arkitektur-rammeverket. Arkitektur-rammeverket skal følges i utvikling av programvare.
+Alle produkt- og prosjektteam er forpliktet til å ha kjennskap til (eller gjøre seg kjent med) arkitektur-rammeverket. Arkitektur-rammeverket skal følges i utvikling av programvare.
 
-Ledende IT-arkitekt har et særlig ansvar i å ha kjennskap arkitektur-rammeverket og være en diskusjonspartner for teamene ved behov.
+Ledende IT-arkitekt har et særlig ansvar for å ha kjennskap til arkitektur-rammeverket og være en diskusjonspartner for teamene ved behov.
 
 # Kontinuerlig forbedring av arkitektur-rammeverket
 Alle utviklings- og prosjektteam samt arkitekter og andre personer i FHI som har innspill skal kunne komme med endringsforslag av arkitektur-rammeverket til arkitekturrådet. Endringsforslag skal kunne fremmes fortløpende i egnete kanaler og arkitekturrådet skal vurdere disse. Innmelder skal kunne få en tilbakemelding om innspillet innen rimelig tid.
