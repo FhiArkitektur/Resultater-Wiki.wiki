@@ -65,3 +65,7 @@ Ledende IT-arkitekt skal:
 * ha myndighet til å ta beslutninger som ligger innenfor omforente arkitektur-rammeverk
 * være rådgivende overfor utviklings- og prosjekt-teamene
 * ha ansvar til å ta opp saker som utfordrer arkitektur-rammeverket i arkitektur-rådet
+
+## Arkitekturforum:
+
+Arkitekturforum skal være en møteplass (først og fremst digitalt) hvor alle som er interessert kan diskutere arkitekturspørsmål.
