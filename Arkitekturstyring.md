@@ -39,7 +39,7 @@ I tillegg skal arkitekturrådet ha ansvar og myndighet til å:
      * sikre etterlevelse av rammeverket
 * utarbeide saksunderlaget til arkitekturstyret
 * ta beslutninger som ligger innenfor arkitektur-rammeverket
-* godkjenner eller avviser designforslag fra utviklingsteam eller prosjekt-team, evt. beslutte at et designforslag har så store implikasjoner at beslutningen må eskaleres til Arkitekturstyret (f.eks. beslutninger som vil føre til en endring av rammeverket eller som kan ha større organisatoriske, teknologiske, finansielle eller omdømmemessige konsekvenser skal løftes til arkitekturstyret
+* godkjenner eller avviser designforslag fra utviklingsteam eller prosjekt-team, evt. beslutte at et designforslag har så store implikasjoner at beslutningen må eskaleres til Arkitekturstyret (f.eks. beslutninger som vil føre til en endring av rammeverket eller som kan ha større organisatoriske, teknologiske, finansielle eller omdømmemessige konsekvenser skal løftes til arkitekturstyret)
 
 ### Medlemmer
 Medlemmer i arkitekturrådet burde dekke et bredt spekter av arkitektur som f.eks.:
