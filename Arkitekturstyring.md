@@ -8,14 +8,14 @@ Her dokumenterer vi hvordan arkitekturstyring ser ut i FHI
 ### Mandat
 Ta arkitektur- eller prinsipielle beslutninger for digitalisering på virksomhetsnivå basert på saksframlegg fra underliggende arkitekturråd.
 Beslutninger bør tas ved å hensynta og vurdere følgende:
-* er det et internt eller eksternt behov intern eller ekstern?
+* er det et internt eller eksternt behov?
 * løser det som er foreslått det interne eller eksterne behovet?
 * er det teknisk gjennomførbart innenfor rammene av tid, penger, kompetanse og tilgjengelig teknologi?
 * er det juridisk gjennomførbart innenfor dagens regelverk?
-* er organisasjonen i stand til å forvalte og videreutvikle løsningen?
-* er arkitekturprinsippene ivaretatt?
+* er organisasjonen i stand til å forvalte og videreutvikle den foreslåtte løsningen?
+* er arkitekturprinsippene ivaretatt eller kreves det noen form for dispensasjon?
 
-Saker som blir vurdert til å ha store konsekvenser (organisatorisk, finansiell, juridisk eller omdømmemessige) skal løftes til TL.
+Saker som blir vurdert til å ha store konsekvenser (strategiske,  organisatoriske, finansielle, juridiske eller omdømmemessige) skal løftes til TL.
 
 ### Medlemmer
 Arkitekturstyret skal representere (eller ivareta interessene til) alle områder i instituttet.
