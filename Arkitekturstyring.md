@@ -18,11 +18,12 @@ Beslutninger bør tas ved å hensynta og vurdere følgende:
 Saker som blir vurdert til å ha store konsekvenser (strategiske,  organisatoriske, finansielle, juridiske eller omdømmemessige) skal løftes til TL.
 
 ### Medlemmer
-Arkitekturstyret skal representere (eller ivareta interessene til) alle områder i instituttet.
-Arkitekturstyret ledes av xxxx
+Arkitekturstyret skal representere (eller ivareta interessene til) alle områder på instituttet.
+Arkitekturstyret ledes av _xxxx_
 
 ### Møtefrekvens
 Møtefrekvensen bør gjøre det mulig å få tatt beslutninger regelmessig og så raskt som mulig (f.eks. ukentlig)
+_(peter: her kunne man foreslå at møtene var planlagt ukentlig, men kunne kanselleres hvis ikke en sak har blitt innsendt minst to dager i forveien...)_ 
 
 
 ## Arkitekturråd
