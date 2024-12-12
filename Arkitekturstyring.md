@@ -101,10 +101,10 @@ Teamene skal gjennomføre en selv-vurdering av designet og basert på utfallet a
 
 Prosjekt- og produktteam SKAL møte i arkitektur-rådet hvis selv-vurderingen tilsier det:
 
-* utviklingen innebærer et nytt design eller en re-design som ikke er iht. omforente arkitektur-prinsipper: presentasjon av designet i arkitektur-rådet
-* utviklingen berører virksomhetskritiske løsninger (f.eks. fellestjenester): presentasjon av designet i arkitektur-rådet
-* utvikling av nye løsninger: presentasjon av designet i arkitektur-rådet
-* utprøving gjennom en PoC: informasjon til arkitektur-rådet og godkjenning av design før man går over i en ny fase
+* utviklingen innebærer et nytt design eller en re-design som ikke er iht. omforente arkitektur-prinsipper: gjennomgang av designet i arkitektur-rådet
+* utviklingen berører virksomhetskritiske løsninger (f.eks. fellestjenester): gjennomgang av designet i arkitektur-rådet
+* utvikling av nye løsninger: gjennomgang av designet i arkitektur-rådet
+* utprøving gjennom en PoC: informasjon til arkitektur-rådet samt gjennomgang av design før man går over i en tyngre utviklingsfase
 * utviklingen baserer seg på omforente arkitektur-prinsipper: informasjon til arkitektur-rådet (ingen møteplikt)
 
 
