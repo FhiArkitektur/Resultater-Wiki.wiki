@@ -23,6 +23,7 @@ Arkitekturstyret ledes av _xxxx_
 
 ### Møtefrekvens
 Møtefrekvensen bør gjøre det mulig å få tatt beslutninger regelmessig og så raskt som mulig (f.eks. ukentlig)
+
 _(peter: her kunne man foreslå at møtene var planlagt ukentlig, men kunne kanselleres hvis ikke en sak har blitt innsendt minst to dager i forveien...)_ 
 
 
