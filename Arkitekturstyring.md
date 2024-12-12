@@ -79,7 +79,7 @@ Produkt- og prosjektteamene skal forholde seg til arkitektur-rammeverket og skal
 Arkitekturstyret er ansvarlig for å kommunisere beslutninger som er tatt i egnete kanaler slik at alle som er interessert i beslutningene skal kunne bli informert.
 Styret har også ansvaret for at beslutningene blir dokumentert på et egnet sted som er tilgjengelig for alle slik at man kan gjenfinne beslutningene på et senere tidspunkt.
 
-_(peter: I am not sure the Arkitekturstyre kan have the operational responsibilitites for communcation and/or documenatation. Seen from a RACI perspective, I judge/agree that they are "**Accountable**", but not "**Responsible**". That is, I think the responsibilitiy for performing the tasks to document and communicate the decisions made by the Arkitekturstyre must be assigned to a role directly associated with the Arkitekturstyre...  whichever role that is...)_ 
+_(peter: I am not sure the Arkitektur**styre** can/should have the operational responsibilitites for communcation and/or documenatation. Seen from a RACI perspective, I judge/agree that they are "**Accountable**", but not "**Responsible**". That is, I think the responsibilitiy for performing the tasks to document and communicate the decisions made by the Arkitekturstyre must be assigned to a role directly associated with the Arkitekturstyre...  whichever role that is...)_ 
 
 Arkitekturrådet er ansvarlig for å kommunisere hvordan og når beslutningen skal operasjonaliseres i egnete kanaler slik at alle som er interessert kan vurdere hvordan deres løsning vil bli påvirket av implementeringen.
 Rådet er også ansvarlig for å dokumentere operasjonaliseringen på et egnet sted som er tilgjengelig for alle slik at man kan gjenfinne operasjonaliseringen til enhver tid.
