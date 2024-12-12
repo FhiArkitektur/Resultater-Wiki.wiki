@@ -42,7 +42,7 @@ I tillegg skal arkitekturrådet ha ansvar og myndighet til å:
 * godkjenner eller avviser designforslag fra utviklingsteam eller prosjekt-team, evt. beslutte at et designforslag har så store implikasjoner at beslutningen må eskaleres til Arkitekturstyret (f.eks. beslutninger som vil føre til en endring av rammeverket eller som kan ha større organisatoriske, teknologiske, finansielle eller omdømmemessige konsekvenser skal løftes til arkitekturstyret)
 
 ### Medlemmer
-Medlemmer i arkitekturrådet burde dekke et bredt spekter av arkitektur som f.eks.:
+Medlemmer i Arkitekturrådet burde dekke et bredt spekter av arkitekturdomener som f.eks.:
 
 * virksomhetsarkitekter
 * løsningsarkitekter
@@ -53,17 +53,17 @@ Medlemmer i arkitekturrådet burde dekke et bredt spekter av arkitektur som f.ek
 * plattformarkitekter
 * tech-leads
 
-Arkitekturrådet skal ledes av en person som utpekes av arkitekturstyret. Lederen skal kunne bruke x% av sin arbeidstid til å lede rådet.
+Arkitekturrådet skal ledes av en person som utpekes av Arkitekturstyret. Lederen skal kunne bruke x% av sin arbeidstid til å lede rådet.
 
 ## Ledende IT-arkitekt:
 
 ### Ansvar og myndighet:
 
 Ledende IT-arkitekt skal:
-* ha ansvar for at all utvikling skjer innenfor omforente arkitektur-rammeverk
+* ha ansvar for at all utvikling skjer innenfor FHIs omforente arkitektur-rammeverk
 * ha myndighet til å ta beslutninger som ligger innenfor omforente arkitektur-rammeverk
 * være rådgivende overfor utviklings- og prosjekt-teamene
-* ha ansvar til å ta opp saker som utfordrer arkitektur-rammeverket i arkitektur-rådet
+* ha ansvar for å ta opp saker som utfordrer arkitektur-rammeverket i arkitektur-rådet
 
 ## Arkitekturforum:
 
