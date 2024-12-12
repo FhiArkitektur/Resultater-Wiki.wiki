@@ -8,8 +8,8 @@ Her dokumenterer vi hvordan arkitekturstyring ser ut i FHI
 ### Mandat
 Ta arkitektur- eller prinsipielle beslutninger for digitalisering på virksomhetsnivå basert på saksframlegg fra underliggende arkitekturråd.
 Beslutninger bør tas ved å hensynta og vurdere følgende:
-* er det behov hos brukeren (intern eller ekstern)?
-* løser det brukerens (intern eller ekstern) behov?
+* er det et internt eller eksternt behov intern eller ekstern?
+* løser det som er foreslått det interne eller eksterne behovet?
 * er det teknisk gjennomførbart innenfor rammene av tid, penger, kompetanse og tilgjengelig teknologi?
 * er det juridisk gjennomførbart innenfor dagens regelverk?
 * er organisasjonen i stand til å forvalte og videreutvikle løsningen?
