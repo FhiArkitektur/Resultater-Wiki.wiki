@@ -87,6 +87,8 @@ Alle produkt- og prosjektteam er forpliktet til å ha kjennskap til (eller gjør
 
 Ledende IT-arkitekt har et særlig ansvar for å ha kjennskap til arkitektur-rammeverket og være en diskusjonspartner for teamene ved behov.
 
+_(peter: here, I would instead suggest: "Representantene i Arkitekturrådet har et særlig ansvar for å ha kjennskap til arkitektur-rammeverket og være diskusjonspartnere og veivisere for teamene ved behov."_
+
 # Kontinuerlig forbedring av arkitektur-rammeverket
 Alle utviklings- og prosjektteam samt arkitekter og andre personer i FHI som har innspill skal kunne komme med endringsforslag av arkitektur-rammeverket til arkitekturrådet. Endringsforslag skal kunne fremmes fortløpende i egnete kanaler og arkitekturrådet skal vurdere disse. Innmelder skal kunne få en tilbakemelding om innspillet innen rimelig tid.
 Beslutninger som arkitekturrådet vurderer å være utenfor deres mandat skal løftes til arkitekturstyret ved behov. 
