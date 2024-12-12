@@ -73,7 +73,7 @@ Ledende IT-arkitekt skal:
 Arkitekturforum skal være en møteplass (først og fremst digitalt) hvor alle som er interessert kan diskutere arkitekturspørsmål.
 
 ## Produkt- og prosjektteam
-Produkt- og prosjektteamene skal forholde seg til arkitektur-rammeverket og skal kunne gi innspill til forbedringer av disse.
+Produkt- og prosjektteamene skal forholde seg til arkitektur-rammeverket og skal kunne gi innspill til forbedringer av disse. Disse teamene bør inkludere eller ha lett tilgang til en løsningsarkitekt som kan være en støttespiller her; slik støtte kan også fås eller bes om via Arkitekturforum. Imidlertid bør en medlem i teamet være utpekt med spesielt ansvar for at arkitekturbeslutninger overholdes.
 
 
 # Kommunikasjon, dokumentasjon og implementering av arkitekturbeslutninger
