@@ -33,7 +33,9 @@ Arkitekturrådet skal være et rådgivende og godkjennende organ og skal kunne k
 
 I tillegg skal arkitekturrådet ha ansvar og myndighet til å:
 
-* operasjonalisere arkitektur-rammeverket
+* operasjonalisere arkitektur-rammeverket, dvs.
+     * å fastsette rammeverket via beslutninger gjort av Arkitekturstyret
+
 * dokumentere og operasjonalisere arkitektur-rammeverket
 * forvalte arkitektur-rammeverket, herunder arkitekturprinsipper etc
 * implementere arkitektur-rammeverket
