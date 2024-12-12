@@ -70,7 +70,7 @@ Ledende IT-arkitekt skal:
 
 ## Arkitekturforum:
 
-Arkitekturforum skal være en møteplass (først og fremst digitalt) hvor alle som er interessert kan diskutere arkitekturspørsmål.
+Arkitekturforum skal være en møteplass (først og fremst digitalt) hvor alle som er interessert kan diskutere arkitekturspørsmål. Det bør etterstrebes å diskutere tekniske spørsmål av en dypere karakter i en annen forum (f.eks. "gamle FHIs" Tech Forum bør revitaliseres for slike tekniske diskusjoner).
 
 ## Produkt- og prosjektteam
 Produkt- og prosjektteamene skal forholde seg til arkitektur-rammeverket og skal kunne gi innspill til forbedringer av disse. Disse teamene bør inkludere eller ha lett tilgang til en løsningsarkitekt som kan være en støttespiller her; slik støtte kan også fås eller bes om via Arkitekturforum. Imidlertid bør et medlem i teamet være utpekt med spesielt ansvar for at arkitekturbeslutninger overholdes.
