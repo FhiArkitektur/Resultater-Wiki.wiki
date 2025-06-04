@@ -1,4 +1,4 @@
-# Legend: O = orientering, D = diskusjon, B = beslutning
+### Legend: O = orientering, D = diskusjon, B = beslutning
 
 # Possible topics
 
