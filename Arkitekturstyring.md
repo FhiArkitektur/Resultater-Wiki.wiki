@@ -84,9 +84,24 @@ Arkitekturforum skal være en møteplass (først og fremst digitalt) for alle so
 [Arkitekturforum på Teams](https://teams.microsoft.com/l/channel/19%3AwNFLbjqNXIvTKwpfKgShqrCIR3zAIwuIWC8ncNpH4oI1%40thread.tacv2/Ark-Forum?groupId=5dc17ba4-9a48-4fc5-a364-0cf151e6aca9&tenantId=54475f80-1baa-4ea9-9185-c0de5cc603fe)
 
 ## Produkt- og prosjektteam
-Produkt- og prosjektteamene som driver med digitalisering (utvikling, forvaltning, anskaffelse av løsninger, systemer, applikasjoner osv.) skal forholde seg til arkitektur-rammeverket og skal kunne gi innspill til forbedringer av disse. Disse teamene bør inkludere eller ha lett tilgang til en løsningsarkitekt som kan være en støttespiller her; slik støtte kan også fås eller bes om via Arkitekturstyret. Imidlertid bør et medlem i teamet være utpekt med spesielt ansvar for at arkitekturprinsipper overholdes.
+Produkt- og prosjektteam samt andre deler av instituttet som driver med digitalisering **skal før oppstart** av digitaliseringsprosjekter, ved større arkitektoniske endringer av digitale produkter (og prosjekter) eller før anskaffelse av nye digitale løsninger, systemer, applikasjoner o.l. legge fram utarbeidete løsningskonseptene for arkitekturstyret for en arkitektonisk vurdering. 
 
-Produkt- og prosjektteam samt andre deler av instituttet som driver med digitalisering skal før oppstart av digitaliseringsprosjekter, ved større arkitektoniske endringer av digitale produkter eller før anskaffelse av nye digitale løsninger, systemer, applikasjoner o.l. legge fram utarbeidete løsningskonseptene for arkitekturstyret for en arkitektonisk vurdering. 
+Teamene skal gjennomføre en selv-vurdering av løsningskonseptet og basert på utfallet av denne møte i arkitekturstyret for å få en vurdering, anbefaling og evt. godkjenning av konseptet.
+
+Prosjekt- og produktteam samt andre deler av instituttet som driver med digitalsiering **skal** møte i arkitektur-rådet hvis selv-vurderingen tilsier at:
+
+* utviklingen eller anskaffelsen innebærer et nytt løsningskonsept eller en re-design som ikke er iht. omforente arkitektur-prinsipper => gjennomgang av løsningskonseptet i arkitekturstyret
+* utviklingen eller anskaffelsen berører virksomhetskritiske løsninger (f.eks. fellestjenester) => gjennomgang av løsningskonseptet i arkitekturstyret
+* utvikling eller anskaffelse av nye løsninger => gjennomgang av løsningskonseptet i arkitekturstyret
+* utprøving gjennom en Proof of Concept (PoC) => informasjon til arkitekturstyret samt gjennomgang av løsningskonseptet før man går over i en mer omfattende utviklingsfase (ingen møteplikt)
+* utviklingen baserer seg på omforente arkitektur-prinsipper => informasjon til arkitekturstyret (ingen møteplikt)
+
+Produkt- og prosjektteamene som driver med digitalisering (utvikling, forvaltning, anskaffelse av løsninger, systemer, applikasjoner osv.) skal forholde seg til arkitektur-rammeverket og skal kunne gi innspill til forbedringer av disse. Disse teamene eller deler av organisasjonen som driver med digitalisering bør inkludere eller ha lett tilgang til en løsningsarkitekt som kan være en støttespiller; slik støtte kan også fås eller bes om via Arkitekturstyret. Imidlertid bør et medlem i teamet eller organisasjonsenheten være utpekt med spesielt ansvar for at arkitekturprinsipper overholdes.
+
+
+
+
+
 
 ## Behandling av saksframlegg
 Saker som skal vurderes av arkitekturstyret skal sendes til lederen av arkitekturstyret gjennom en egnet kanal (f.eks. e-post eller gjennom en ny sak i et saksbehandlingsverktøy som Planner, Gitgub eller Azure Devops e.l.). Dette skal skje senest 14 dager før neste møtet i arkitekturstyret **(OBS: Legg ut møteplan et sted)**
@@ -99,10 +114,9 @@ Innsender av saksframlegget skal benytte seg av følgende mal for beskrivelse av
 # Kommunikasjon, dokumentasjon og implementering av arkitekturbeslutninger
 
 ## Kommunikasjon og dokumentasjon
-Arkitekturstyret er ansvarlig for å kommunisere beslutninger som er tatt i egnete kanaler slik at alle som er interessert i beslutningene skal kunne bli informert.
-Styret har også ansvaret for at beslutningene blir dokumentert på et egnet sted som er tilgjengelig for alle slik at man kan gjenfinne beslutningene på et senere tidspunkt.
+Arkitekturstyret er ansvarlig for at beslutninger som er tatt blir kommunisert til resten av organisasjonen i egnete kanaler.
 
-_(peter: I am not sure the Arkitektur**styre** can/should have the operational responsibilitites for communcation and/or documenatation. Seen from a RACI perspective, I judge/agree that they are "**Accountable**", but not "**Responsible**". That is, I think the responsibilitiy for performing the tasks to document and communicate the decisions made by the Arkitekturstyre must be assigned to a role directly associated with the Arkitekturstyre...  whichever role that is...)_ 
+Styret har også ansvaret for at beslutningene blir dokumentert på et egnet sted som er tilgjengelig for alle slik at man kan gjenfinne beslutningene på et senere tidspunkt.
 
 Arkitekturstyret er ansvarlig for å kommunisere hvordan og når beslutningen skal operasjonaliseres i egnete kanaler slik at alle som er interessert kan vurdere hvordan deres løsning vil bli påvirket av implementeringen.
 Rådet er også ansvarlig for å dokumentere operasjonaliseringen på et egnet sted som er tilgjengelig for alle slik at man kan gjenfinne operasjonaliseringen til enhver tid.
@@ -116,16 +130,6 @@ Ledende IT-arkitekt har et særlig ansvar for å ha kjennskap til arkitektur-ram
 Alle utviklings- og prosjektteam samt arkitekter og andre personer i FHI som har innspill skal kunne komme med endringsforslag av arkitektur-rammeverket til arkitekturstyret. Endringsforslag skal kunne fremmes fortløpende i egnete kanaler og arkitekturstyret skal vurdere disse. Innmelder skal kunne få en tilbakemelding om innspillet innen rimelig tid.
 Beslutninger som arkitekturstyret vurderer å være utenfor deres mandat skal løftes til neste nivå (f.eks. porteføljstyret eller TL) ved behov. 
 
-# Prosjekter og produkter
-Utviklingsteam med ansvar for produkter (produktteam) og utviklingsteam med ansvar for prosjekter (prosjektteam) skal kunne få råd om og godkjenning av arkitektur-design av arkitekturstyret.
-Teamene skal gjennomføre en selv-vurdering av designet og basert på utfallet av denne møte i arkitekturrådet for å få en godkjenning av designet, dvs. før utviklingen starter.
 
-Prosjekt- og produktteam SKAL møte i arkitektur-rådet hvis selv-vurderingen tilsier at:
-
-* utviklingen innebærer et nytt design eller en re-design som ikke er iht. omforente arkitektur-prinsipper: gjennomgang av designet i arkitekturstyret
-* utviklingen berører virksomhetskritiske løsninger (f.eks. fellestjenester): gjennomgang av designet i arkitekturstyret
-* utvikling av nye løsninger: gjennomgang av designet i arkitekturstyret
-* utprøving gjennom en PoC: informasjon til arkitekturstyret samt gjennomgang av design før man går over i en mer omfattende utviklingsfase
-* utviklingen baserer seg på omforente arkitektur-prinsipper: informasjon til arkitekturstyret (ingen møteplikt)
 
 
