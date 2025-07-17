@@ -6,7 +6,7 @@ Her dokumenterer vi hvordan arkitekturstyring ser ut i FHI
 
 ## Arkitekturstyre
 ### Mandat
-Gjennomfører vurderinger og gi anbefalinger eller avslag av arkitekturkonsepter ifm. digitaliseringsprosjekter (utvikling, kjøp av løsninger) og digital produktutvikling på  virksomhetsnivå basert på saksframlegg fra prosjekteiere (evt. representert av prosjektleder) og produkteiere (evt. en representant for produkteier).
+Arkitekturstyret skal gjennomføre vurderinger og gi anbefalinger eller avslag av arkitekturkonsepter ifm. digitaliseringsprosjekter (utvikling, kjøp av løsninger) og digital produktutvikling på  virksomhetsnivå basert på saksframlegg fra prosjekteiere (evt. representert av prosjektleder) og produkteiere (evt. en representant for produkteier).
 Vurderinger, anbefalinger og beslutninger bør tas ved å hensynta og vurdere følgende bl.a.:
 * hvilket behov skal dekkes?
 * løser det foreslåtte løsningskonseptet behovet på best mulig vis?
@@ -21,6 +21,15 @@ Vurderinger, anbefalinger og beslutninger bør tas ved å hensynta og vurdere f�
 
 Saker som blir vurdert til å ha store konsekvenser (strategiske,  organisatoriske, finansielle, juridiske eller omdømmemessige) skal løftes til neste nivå (porteføljestyret eller TL).
 
+I tillegg skal arkitekturstyret ha ansvar og myndighet til å:
+
+* _operasjonalisere_ arkitektur-rammeverket (herunder arkitekturprinsipper, osv.), ved å:
+     * fastsette rammeverket via beslutninger gjort av Arkitekturstyret
+     * dokumentere, implementere og forvalte rammeverket samt
+     * kommunisere endringer i rammeverket til interessenter
+     * sikre etterlevelse av rammeverket
+
+
 ### Medlemmer
 Arkitekturstyret skal representere (eller ivareta interessene til) alle områder på instituttet.
 Arkitekturstyret ledes av en utpekt leder med tilstrekkelig mandat, kompetanse og tid.
@@ -28,21 +37,6 @@ Arkitekturstyret ledes av en utpekt leder med tilstrekkelig mandat, kompetanse o
 ### Møtefrekvens
 Møtefrekvensen bør gjøre det mulig å få tatt vurderinger og beslutninger regelmessig og så raskt som mulig (f.eks. 2x månedlig)
 
-
-
-## Arkitekturråd
-### Mandat
-Arkitekturrådet skal være et rådgivende og godkjennende organ og skal kunne kontaktes (gjennom møter, digitale kanaler etc.) ved utfordringer som ikke kan løses i utviklings-teamene.
-
-I tillegg skal arkitekturrådet ha ansvar og myndighet til å:
-
-* _operasjonalisere_ arkitektur-rammeverket (herunder arkitekturprinsipper, osv.), ved å:
-     * fastsette rammeverket via beslutninger gjort av Arkitekturstyret
-     * dokumentere, implementere og forvalte rammeverket samt
-     * sikre etterlevelse av rammeverket
-* utarbeide saksunderlaget til arkitekturstyret
-* ta beslutninger som ligger innenfor arkitektur-rammeverket
-* godkjenner eller avviser designforslag fra utviklingsteam eller prosjekt-team, evt. beslutte at et designforslag har så store implikasjoner at beslutningen må eskaleres til Arkitekturstyret (f.eks. beslutninger som vil føre til en endring av rammeverket eller som kan ha større organisatoriske, teknologiske, finansielle eller omdømmemessige konsekvenser skal løftes til arkitekturstyret)
 
 ### Medlemmer
 Medlemmer i Arkitekturrådet burde dekke et bredt spekter av arkitekturdomener som f.eks.:
@@ -56,7 +50,6 @@ Medlemmer i Arkitekturrådet burde dekke et bredt spekter av arkitekturdomener s
 * plattformarkitekter
 * tech-leads
 
-Arkitekturrådet skal ledes av en person som utpekes av Arkitekturstyret. Lederen skal kunne bruke x% av sin arbeidstid til å lede rådet.
 
 ## Ledende IT-arkitekt:
 
@@ -70,10 +63,10 @@ Ledende IT-arkitekt skal:
 
 ## Arkitekturforum:
 
-Arkitekturforum skal være en møteplass (først og fremst digitalt) hvor alle som er interessert kan diskutere arkitekturspørsmål. Det bør etterstrebes å diskutere tekniske spørsmål av en dypere karakter i en annen forum (f.eks. "gamle FHIs" Tech Forum bør revitaliseres for slike tekniske diskusjoner).
+Arkitekturforum skal være en møteplass (først og fremst digitalt) hvor alle som er interessert i å diskutere arkitekturspørsmål. Det bør etterstrebes å diskutere tekniske spørsmål av en dypere karakter i en andre fora
 
 ## Produkt- og prosjektteam
-Produkt- og prosjektteamene skal forholde seg til arkitektur-rammeverket og skal kunne gi innspill til forbedringer av disse. Disse teamene bør inkludere eller ha lett tilgang til en løsningsarkitekt som kan være en støttespiller her; slik støtte kan også fås eller bes om via Arkitekturforum. Imidlertid bør et medlem i teamet være utpekt med spesielt ansvar for at arkitekturbeslutninger overholdes.
+Produkt- og prosjektteamene skal forholde seg til arkitektur-rammeverket og skal kunne gi innspill til forbedringer av disse. Disse teamene bør inkludere eller ha lett tilgang til en løsningsarkitekt som kan være en støttespiller her; slik støtte kan også fås eller bes om via Arkitekturstyret. Imidlertid bør et medlem i teamet være utpekt med spesielt ansvar for at arkitekturprinsipper overholdes.
 
 
 # Kommunikasjon, dokumentasjon og implementering av arkitekturbeslutninger
@@ -84,30 +77,30 @@ Styret har også ansvaret for at beslutningene blir dokumentert på et egnet ste
 
 _(peter: I am not sure the Arkitektur**styre** can/should have the operational responsibilitites for communcation and/or documenatation. Seen from a RACI perspective, I judge/agree that they are "**Accountable**", but not "**Responsible**". That is, I think the responsibilitiy for performing the tasks to document and communicate the decisions made by the Arkitekturstyre must be assigned to a role directly associated with the Arkitekturstyre...  whichever role that is...)_ 
 
-Arkitekturrådet er ansvarlig for å kommunisere hvordan og når beslutningen skal operasjonaliseres i egnete kanaler slik at alle som er interessert kan vurdere hvordan deres løsning vil bli påvirket av implementeringen.
+Arkitekturstyret er ansvarlig for å kommunisere hvordan og når beslutningen skal operasjonaliseres i egnete kanaler slik at alle som er interessert kan vurdere hvordan deres løsning vil bli påvirket av implementeringen.
 Rådet er også ansvarlig for å dokumentere operasjonaliseringen på et egnet sted som er tilgjengelig for alle slik at man kan gjenfinne operasjonaliseringen til enhver tid.
 
 # Etterlevelse
-Alle produkt- og prosjektteam er forpliktet til å ha kjennskap til (eller gjøre seg kjent med) arkitektur-rammeverket. Arkitektur-rammeverket skal følges i utvikling av programvare.
+Alle produkt- og prosjektteam er forpliktet til å ha kjennskap til (eller gjøre seg kjent med) arkitektur-rammeverket. Arkitektur-rammeverket skal følges i utvikling av programvare og ved innkjøp av digitale løsniger.
 
 Ledende IT-arkitekt har et særlig ansvar for å ha kjennskap til arkitektur-rammeverket og være en diskusjonspartner for teamene ved behov.
 
 _(peter: here, I would instead suggest: "Representantene i Arkitekturrådet har et særlig ansvar for å ha kjennskap til arkitektur-rammeverket og være diskusjonspartnere og veivisere for teamene ved behov."_
 
 # Kontinuerlig forbedring av arkitektur-rammeverket
-Alle utviklings- og prosjektteam samt arkitekter og andre personer i FHI som har innspill skal kunne komme med endringsforslag av arkitektur-rammeverket til arkitekturrådet. Endringsforslag skal kunne fremmes fortløpende i egnete kanaler og arkitekturrådet skal vurdere disse. Innmelder skal kunne få en tilbakemelding om innspillet innen rimelig tid.
-Beslutninger som arkitekturrådet vurderer å være utenfor deres mandat skal løftes til arkitekturstyret ved behov. 
+Alle utviklings- og prosjektteam samt arkitekter og andre personer i FHI som har innspill skal kunne komme med endringsforslag av arkitektur-rammeverket til arkitekturstyret. Endringsforslag skal kunne fremmes fortløpende i egnete kanaler og arkitekturstyret skal vurdere disse. Innmelder skal kunne få en tilbakemelding om innspillet innen rimelig tid.
+Beslutninger som arkitekturstyret vurderer å være utenfor deres mandat skal løftes til neste nivå (f.eks. porteføljstyret eller TL) ved behov. 
 
 # Prosjekter og produkter
-Utviklingsteam med ansvar for produkter (produktteam) og utviklingsteam med ansvar for prosjekter (prosjektteam) skal kunne få råd om og godkjenning av arkitektur-design av arkitekturrådet.
+Utviklingsteam med ansvar for produkter (produktteam) og utviklingsteam med ansvar for prosjekter (prosjektteam) skal kunne få råd om og godkjenning av arkitektur-design av arkitekturstyret.
 Teamene skal gjennomføre en selv-vurdering av designet og basert på utfallet av denne møte i arkitekturrådet for å få en godkjenning av designet, dvs. før utviklingen starter.
 
-Prosjekt- og produktteam SKAL møte i arkitektur-rådet hvis selv-vurderingen tilsier det:
+Prosjekt- og produktteam SKAL møte i arkitektur-rådet hvis selv-vurderingen tilsier at:
 
-* utviklingen innebærer et nytt design eller en re-design som ikke er iht. omforente arkitektur-prinsipper: gjennomgang av designet i arkitektur-rådet
-* utviklingen berører virksomhetskritiske løsninger (f.eks. fellestjenester): gjennomgang av designet i arkitektur-rådet
-* utvikling av nye løsninger: gjennomgang av designet i arkitektur-rådet
-* utprøving gjennom en PoC: informasjon til arkitektur-rådet samt gjennomgang av design før man går over i en tyngre utviklingsfase
-* utviklingen baserer seg på omforente arkitektur-prinsipper: informasjon til arkitektur-rådet (ingen møteplikt)
+* utviklingen innebærer et nytt design eller en re-design som ikke er iht. omforente arkitektur-prinsipper: gjennomgang av designet i arkitekturstyret
+* utviklingen berører virksomhetskritiske løsninger (f.eks. fellestjenester): gjennomgang av designet i arkitekturstyret
+* utvikling av nye løsninger: gjennomgang av designet i arkitekturstyret
+* utprøving gjennom en PoC: informasjon til arkitekturstyret samt gjennomgang av design før man går over i en mer omfattende utviklingsfase
+* utviklingen baserer seg på omforente arkitektur-prinsipper: informasjon til arkitekturstyret (ingen møteplikt)
 
 
