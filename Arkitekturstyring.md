@@ -81,6 +81,13 @@ Arkitekturforum skal være en møteplass (først og fremst digitalt) hvor alle s
 ## Produkt- og prosjektteam
 Produkt- og prosjektteamene skal forholde seg til arkitektur-rammeverket og skal kunne gi innspill til forbedringer av disse. Disse teamene bør inkludere eller ha lett tilgang til en løsningsarkitekt som kan være en støttespiller her; slik støtte kan også fås eller bes om via Arkitekturstyret. Imidlertid bør et medlem i teamet være utpekt med spesielt ansvar for at arkitekturprinsipper overholdes.
 
+## Behandling av saksframlegg
+Saker som skal vurderes av arkitekturstyret skal sendes til lederen av arkitekturstyret gjennom en egnet kanal (f.eks. e-post eller gjennom en ny sak i et saksbehandlingsverktøy som Planner, Gitgub eller Azure Devops e.l.). Dette skal skje senest 14 dager før neste møtet i arkitekturstyret **(OBS: Legg ut møteplan et sted)**
+Innsender av saksframlegget skal få tilbakemelding om og når saken kan tas opp så snart som mulig etter innsending.
+
+Innsender av saksframlegget skal benytte seg av følgende mal for beskrivelse av saken:
+**Lenke til MAL**
+
 
 # Kommunikasjon, dokumentasjon og implementering av arkitekturbeslutninger
 
