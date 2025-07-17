@@ -107,7 +107,8 @@ Alle prinsippene understøtter [Folkehelseinstituttets strategi for 2024-2027](h
 [Informasjonsklassifisering i FHI](https://folkehelse.sharepoint.com/:w:/s/1350/EfBjsTXCzjlDp6bJnI96OoYBiEUkzxKeflBa3NLDTfKI0A?e=pn3kVj)
 
 # Dataforvaltning
-1. **Bruk autoritative kilder:** Etabler og bruk autoritative kilder for data og informasjon på tvers av organisasjonen. Unngå duplikater hvis mulig og sørg for at det brukes de samme master data kildene for å unngå inkonsistens og uklarheter:
+1. **Bruk autoritative kilder:** Etabler og bruk autoritative kilder for data og informasjon på tvers av organisasjonen. Unngå duplikater hvis mulig og sørg for at det brukes de samme master data kildene for å unngå inkonsistens og uklarheter.
+1. **Datakvalitet by design:** Bygg inn data validering, rensing og kvalitetskontroller fra start av. Implementer automatiske kontroller når data kommer inn og bruk kvalitetsstandarder for data
 
 
 
