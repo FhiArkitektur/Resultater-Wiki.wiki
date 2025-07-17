@@ -2,6 +2,16 @@ Her dokumenterer vi hvordan arkitekturstyring ser ut i FHI
 
 # UTKAST!
 
+# Verdien av arkitekturstyring
+* Tjenester og løsninger som henger sammen => bedre brukeropplevelse for interne og eksterne brukere
+* Gjenbruk av tjenester og løsninger => tid- og kostnadsbesparelse
+* Behov for færre avklaringer siden rammene er satt => større agilitet og autonomi i utviklings og -anskaffelsesløpet som sparer tid og penger
+* Enklere forvaltning av tjenester og løsninger pga. standardisering => tid- og kostnadsbesparelse
+* Færre og likere tjenester og løsninger => bedre kontroll samt kostnadsbesparelse
+* Fleksible og robuste tjenester og løsninger => større tilpasningsdyktighet ved endringer
+* Løsninger og arkitektur som understøtter FHI’s strategi og mål
+* Tverrfaglig kompetansebygging og samhandling gjennom egnete møteplasser
+
 # Styringsstruktur
 
 ## Arkitekturstyre
