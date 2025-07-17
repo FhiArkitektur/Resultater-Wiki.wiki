@@ -19,6 +19,9 @@ Alle prinsippene understøtter [Folkehelseinstituttets strategi for 2024-2027](h
 | **11** | Ha informasjonssikkerhet, personvern og sporbarhet i fokus. | <ul><li>Økt konfidensialitet, integritet og tilgjengelighet.</li><li>Følger Normen.</li><li>Brukerne har mer tillit til Folkehelseinstituttets løsninger.</li><li>Utsatte grupper har bedre vern.</li></ul> | <ul><li>Gjør deg kjent med retningslinjer for informasjonssikkerhet i Folkehelseinstituttet.</li><li>Sørg for at tjenester har innebygget sikkerhet og personvern</li><li>Legg til rette for enkel innsynshåndtering.</li><li>Dekk relevante NOARK-krav for arkivering.</li><li>Involver juridisk kompetanse tidlig for rådgivning.</li><li>Start arbeid med ROS og DPIA tidlig.</li></ul> | [DigDir P7: Sørg for tillit til oppgaveløsninge](https://www.digdir.no/digital-samhandling/prinsipp-7-sorg-tillit-til-oppgavelosningen/1064) |
 
 
+# Lenke til word dokument med prinsipper for virksomhet og forretning
+[Prinsipper virksomhet og forretning](https://folkehelse.sharepoint.com/:w:/s/sp000002720/EfJz5XYC5w1Avsdxy72upDsBczD-1heWSSH8sFNYohQUqg?e=2p5l7I)
+
 
 
 
