@@ -7,25 +7,27 @@ Her dokumenterer vi hvordan arkitekturstyring ser ut i FHI
 ## Arkitekturstyre
 ### Mandat
 Gjennomfører vurderinger og gi anbefalinger eller avslag av arkitekturkonsepter ifm. digitaliseringsprosjekter (utvikling, kjøp av løsninger) og digital produktutvikling på  virksomhetsnivå basert på saksframlegg fra prosjekteiere (evt. representert av prosjektleder) og produkteiere (evt. en representant for produkteier).
-Vurderinger, anbefalinger og beslutninger bør tas ved å hensynta og vurdere følgende:
+Vurderinger, anbefalinger og beslutninger bør tas ved å hensynta og vurdere følgende bl.a.:
 * hvilket behov skal dekkes?
-* løser det foreslåtte løsningskonsept behovet på best mulig vis?
-er det mulig å gjenbruke eksisterende løsninger som kan dekke behovet?
-er det mulig å anskaffe løsninger som dekke behovet?
-* er det gjennomførbart innenfor rammene av tid, penger, kompetanse og tilgjengelig teknologi?
+* løser det foreslåtte løsningskonseptet behovet på best mulig vis?
+* er det mulig å gjenbruke eksisterende løsninger som kan dekke behovet?
+* er det mulig å anskaffe løsninger som kan dekke behovet?
+* er løsningskonseptet gjennomførbart innenfor rammene av kompetanse og tilgjengelig teknologi?
 * er organisasjonen i stand til å forvalte og videreutvikle den foreslåtte løsningen?
+* passer løsningskonseptet inn i dagens systemlandskap?
+* er det løsninger som kan avvikles pga. det nye løsningskonseptet?
+* har det foreslåtte løsningskonseptet blitt vurdert som gjenbrukbar?
 * er arkitekturprinsippene ivaretatt eller kreves det noen form for dispensasjon?
 
 Saker som blir vurdert til å ha store konsekvenser (strategiske,  organisatoriske, finansielle, juridiske eller omdømmemessige) skal løftes til neste nivå (porteføljestyret eller TL).
 
 ### Medlemmer
 Arkitekturstyret skal representere (eller ivareta interessene til) alle områder på instituttet.
-Arkitekturstyret ledes av _xxxx_
+Arkitekturstyret ledes av en utpekt leder med tilstrekkelig mandat, kompetanse og tid.
 
 ### Møtefrekvens
-Møtefrekvensen bør gjøre det mulig å få tatt beslutninger regelmessig og så raskt som mulig (f.eks. ukentlig)
+Møtefrekvensen bør gjøre det mulig å få tatt vurderinger og beslutninger regelmessig og så raskt som mulig (f.eks. 2x månedlig)
 
-_(peter: her kunne man foreslå at møtene var planlagt ukentlig, men kunne kanselleres hvis ikke en sak har blitt innsendt minst to dager i forveien...)_ 
 
 
 ## Arkitekturråd
