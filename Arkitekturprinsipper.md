@@ -95,7 +95,15 @@ Alle prinsippene understøtter [Folkehelseinstituttets strategi for 2024-2027](h
   - Zero Trust Architecture /bjek
   - Bruk av Co-pilot /bjek
 
-# Informasjonsklassifisering i FHI
+
+# Informasjonssikkerhet
+## Utkast referansearkitektur
+[Utkast referansearkitektur](https://folkehelse.sharepoint.com/:w:/s/1350/ERLt5mXLGbhLgsBy7M0MqOIBlXBNWuCsarjB7IvCxn3U8w?e=Zgi43F)
+
+##Utkast sonemodell FHI
+[Utkast sonemodell FHI](https://folkehelse.sharepoint.com/:w:/s/1350/Eb6O1q8x0ipDglU3nIQdNPYBFiv16RqXfgUihcMWuVwlhw?e=85zmQK)
+
+##  Informasjonsklassifisering i FHI
 [Informasjonsklassifisering i FHI](https://folkehelse.sharepoint.com/:w:/s/1350/EfBjsTXCzjlDp6bJnI96OoYBiEUkzxKeflBa3NLDTfKI0A?e=pn3kVj)
 
 
