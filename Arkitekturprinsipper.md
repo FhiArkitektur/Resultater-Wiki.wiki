@@ -1,6 +1,4 @@
-# Kopi av arkitekturprinsipper
-
-# Arkitekturprinsipper Folkehelseinstituttet
+# Kopi av Arkitekturprinsipper Folkehelseinstituttet
 
 Arkitekturprinsippene tar utgangspunkt i [Digdirs overordnede arkitekturprinsipper](https://www.digdir.no/digital-samhandling/overordnede-arkitekturprinsipper/1065)
 
