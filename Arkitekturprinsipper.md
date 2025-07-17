@@ -109,6 +109,15 @@ Alle prinsippene understøtter [Folkehelseinstituttets strategi for 2024-2027](h
 # Dataforvaltning
 1. **Bruk autoritative kilder:** Etabler og bruk autoritative kilder for data og informasjon på tvers av organisasjonen. Unngå duplikater hvis mulig og sørg for at det brukes de samme master data kildene for å unngå inkonsistens og uklarheter.
 1. **Datakvalitet by design:** Bygg inn data validering, rensing og kvalitetskontroller fra start av. Implementer automatiske kontroller når data kommer inn og bruk kvalitetsstandarder for data
+1. **Data Governance og -eierskap:** Sørg for at det finnes klare roller og prosesser for eierskap og forvaltning for alle dataprodukter. 
+1. **Personvern og sikkerhet by design:** Implementer beskyttelsesmekanismer for personvern og sikkerhet, som f.eks. kryptering, tilgangsstyring, pseudonymisering, maskering o.l.. Sørg for at lovverk som f.eks. GDPR er ivaretatt.
+1. **Forvaltning av data gjennom livsløpet:** Ha klare retningslinjer for oppbevaring, arkivering og sletting av data. Implementer automatiserte prosesser for å håndtere data over tid.
+1. **Standardisert data arkitektur:** Benytt konsistente data modeller, formater and navnekonvensjoner på tvers av systemene. Bruk data standarder som muliggjør interoperabilitet og understøtter maskin til maskin integrasjoner.
+1. **Datatilgang gjennom API:** Tilgjengeliggjør data gjennom godt beskrevne API’er som støtter sikker og kontrollert tilgang til data. Dette støtter gjenbruk av data, enklere forvaltning og sørger for bedre overvåking av data-bruken.
+1. **Data observasjon og monitorering: **Implementer en helhetlig monitorering av dataflyten, kvalitetsindikatorer og bruksmønstre. Etabler varsler for avvik og sørg for at dataflyten er synlig på tvers av virksomheten
+* **Metadataforvaltning**: Sørg for helhetlig og forståelig dokumentasjon av databehandlingen, begrepsdefinisjoner, tekniske spesifikasjoner og sammenhenger. Dette sørger for enklere og bedre datasøk og -gjenfinning, -forståelse og -bruk samt konsekvensanalyser
+1. **Skalerbar og robust data infrastruktur:** Sørge for at endringer i data-volum, oppdateringshyppighet og data-formater og -typer er hensyntatt sammen med responstider og tilgjengelighet. Implementer backup, gjenoppretting og reserveløsninger for å sikre kontinuerlig drift og virksomheten
+
 
 
 
