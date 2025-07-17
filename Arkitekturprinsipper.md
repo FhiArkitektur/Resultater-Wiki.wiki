@@ -107,7 +107,7 @@ Alle prinsippene understøtter [Folkehelseinstituttets strategi for 2024-2027](h
 [Informasjonsklassifisering i FHI](https://folkehelse.sharepoint.com/:w:/s/1350/EfBjsTXCzjlDp6bJnI96OoYBiEUkzxKeflBa3NLDTfKI0A?e=pn3kVj)
 
 # Dataforvaltning
-1. Single Source of Truth Establish one authoritative source for each data element across the organization. Avoid data duplication and ensure all systems reference the same master data to prevent inconsistencies and conflicts.
+1. **Bruk autoritative kilder:** Etabler og bruk autoritative kilder for data og informasjon på tvers av organisasjonen. Unngå duplikater hvis mulig og sørg for at det brukes de samme master data kildene for å unngå inkonsistens og uklarheter:
 
 
 
