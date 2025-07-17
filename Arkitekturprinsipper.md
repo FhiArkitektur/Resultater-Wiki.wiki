@@ -23,7 +23,77 @@ Alle prinsippene understøtter [Folkehelseinstituttets strategi for 2024-2027](h
 [Prinsipper virksomhet og forretning](https://folkehelse.sharepoint.com/:w:/s/sp000002720/EfJz5XYC5w1Avsdxy72upDsBczD-1heWSSH8sFNYohQUqg?e=2p5l7I)
 
 
+# Prinsipper utviklerne skal kjenne til ##
 
+- Utviklerne skal følge prosedyrer og retningslinjer for sikker utvikling
+  - Retningslinjer for oppsett av nye prosjekter
+  - Public vs private repo
+  - SAST (Static application security testing)
+    - [Github Advanced Security]( https://docs.github.com/en/get-started/learning-about-github/about-github-advanced-security)
+  - [OWASP top 10]( https://owasp.org/www-project-top-ten/)  Kanskje burde erstattes av denne https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/stable-en/02-checklist/05-checklist /bjek
+  - All kode skal igjennom Pull Request med review
+  - Sørge for etablering av  nødvendige tester
+    - Enhetstester
+    - Integrasjonstester
+    - GUI testing
+  - Følge krav til transportkryptering
+  - Rutiner for oppdatering av rammeverk og tredjepartskomponenter
+    - Sørge for at bygg-pipeline skal inneholde automatisert sikkerhetsskanning av tredjepartsbiblioteker/rammeverk
+      - Dependabot
+      - Renovate(KREG)
+    -  Alltid oppgradere biblioteker til siste minor versjon
+    -  Styrt oppgradering til nye versjoner av rammeverk
+  - Rutiner for å følge med på sårbarhetssjekker (altid oppgradere biblioteker til siste minor versjon /bjek)
+  - Minimum 2 miljøer
+    - Dev, Test
+    - QA, Stage
+    - PROD
+    - De forskjellige miljøene innad i FHI kan sette egne rammer innenfor dette
+  - Ivareta krav til bruk av personopplysninger i utvikling og test
+  - Utviklerteamene skal bruke kjente agile utviklingsmetodikker
+- Bruk av teknologistack 
+  - Det gis frihet innenfor gitte rammer
+    - FHI og Pasientregistre
+      - .Net, Entity Framework, Linq(ORM)
+      - Angular, React, Blazor, Typescript, Felles designbibliotek
+      - MSSql
+    - KREG
+      - Java, Hibernate (ORM)
+      - Angular, React, Typescript, Felles designbibliotek
+      - MySQL, MSSql 
+  - De forskjellige miljøene kan sette strammere rammer for hvilken stack som skal gjelde
+- Krav i FHI
+  - Gjenbruk av kode, felles komponenter og tjenester
+    - HelseID
+    - FHI.Grunndata
+    - Nasjonale fellestjenester
+      - Maskinporten
+      - SSB
+      - Brreg
+      - Kontakt og reservasjonsregister
+      - FinnKode
+      - HelseNorge.no
+      - med mer 	
+  - Universell utforming
+    - Eksterne applikasjoner 
+    - Følge anbefalinger for interne applikasjoner, spesielt der en applikasjon har utstrakt bruk
+    - Bruke Felles designbibliotek
+  - Tilgangsstyring
+    - Eksterne brukere - HelseID
+    - Interne brukere - Entra ID/AD
+    - Differensiert
+  - Navnestandard
+  - Logging og monitorering
+  - Metadata
+  - Dokumentasjon
+  - Delta i risikoanalyser
+  - Traffic - All network traffic must be initiated from the more secure zone to a less secure zone, never the opposite way (vet ikke om dette passer her /bjek)
+  - Server decides cipher order /bjek
+  - Branching strategy /bjek
+  - Database config in build (ref. liquibase in Java) /bjek
+  - Principle of Least Privilege /bjek
+  - Zero Trust Architecture /bjek
+  - Bruk av Co-pilot /bjek
 
 
 
