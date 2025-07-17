@@ -115,7 +115,7 @@ Alle prinsippene understøtter [Folkehelseinstituttets strategi for 2024-2027](h
 1. **Standardisert data arkitektur:** Benytt konsistente data modeller, formater and navnekonvensjoner på tvers av systemene. Bruk data standarder som muliggjør interoperabilitet og understøtter maskin til maskin integrasjoner.
 1. **Datatilgang gjennom API:** Tilgjengeliggjør data gjennom godt beskrevne API’er som støtter sikker og kontrollert tilgang til data. Dette støtter gjenbruk av data, enklere forvaltning og sørger for bedre overvåking av data-bruken.
 1. **Data observasjon og monitorering: **Implementer en helhetlig monitorering av dataflyten, kvalitetsindikatorer og bruksmønstre. Etabler varsler for avvik og sørg for at dataflyten er synlig på tvers av virksomheten
-* **Metadataforvaltning**: Sørg for helhetlig og forståelig dokumentasjon av databehandlingen, begrepsdefinisjoner, tekniske spesifikasjoner og sammenhenger. Dette sørger for enklere og bedre datasøk og -gjenfinning, -forståelse og -bruk samt konsekvensanalyser
+1. **Metadataforvaltning**: Sørg for helhetlig og forståelig dokumentasjon av databehandlingen, begrepsdefinisjoner, tekniske spesifikasjoner og sammenhenger. Dette sørger for enklere og bedre datasøk og -gjenfinning, -forståelse og -bruk samt konsekvensanalyser
 1. **Skalerbar og robust data infrastruktur:** Sørge for at endringer i data-volum, oppdateringshyppighet og data-formater og -typer er hensyntatt sammen med responstider og tilgjengelighet. Implementer backup, gjenoppretting og reserveløsninger for å sikre kontinuerlig drift og virksomheten
 
 
