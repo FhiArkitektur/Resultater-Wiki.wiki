@@ -39,6 +39,9 @@ I tillegg skal arkitekturstyret ha ansvar og myndighet til å:
      * kommunisere endringer i rammeverket til interessenter
      * sikre etterlevelse av rammeverket
 
+### Eskalering
+Beslutninger som ligger utenfor arkitekturstyrets mandat skal løftes til neste nivå (f.eks. porteføljestyret eller TL).
+
 
 ### Medlemmer
 Arkitekturstyret skal representere (eller ivareta interessene til) alle områder på instituttet.
